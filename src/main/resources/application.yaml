@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: ecommerce
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/ecommerce_db
+      database: ecommerce_db
+server:
+  port: 8080
